@@ -1,4 +1,4 @@
-import { WSClient } from "./ws";
+import { WSClient } from "./ws.js";
 
 class McpExportBridge {
   ws: WSClient;

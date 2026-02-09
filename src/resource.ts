@@ -1,5 +1,5 @@
-import { WSClient } from "./ws";
-import { McpExportBridge } from "./bridge";
+import { WSClient } from "./ws.js";
+import { McpExportBridge } from "./bridge.js";
 
 function resource(functionChain: string) {
   return `mcp:resource.${functionChain}` as `mcp:resource.${string}`;

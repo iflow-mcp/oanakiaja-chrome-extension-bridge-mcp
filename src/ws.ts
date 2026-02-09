@@ -1,5 +1,5 @@
 import { WebSocketServer, type WebSocket } from "ws";
-import { uuid } from "./utils/uuid";
+import { uuid } from "./utils/uuid.js";
 
 class WSClient {
   _ws: WebSocketServer;

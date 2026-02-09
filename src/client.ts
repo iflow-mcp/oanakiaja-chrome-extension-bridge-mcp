@@ -1,7 +1,7 @@
-import { occupiedPort } from "./utils/port";
-import { WSClient } from "./ws";
-import { Tools } from "./tools";
-import { Resources } from "./resource";
+import { occupiedPort } from "./utils/port.js";
+import { WSClient } from "./ws.js";
+import { Tools } from "./tools.js";
+import { Resources } from "./resource.js";
 
 export class Client {
   port: number;
